@@ -1,0 +1,23 @@
+body{
+    font-family: Arial;
+    margin: 30px;
+}
+
+table{
+    border-collapse: collapse;
+    width: 70%;
+}
+
+table, th, td{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: blue;
+}
+
+button{
+    padding: 8px 15px;
+}
